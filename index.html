@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ᴏᴛᴘ ᴋɪɴɢ 👑 | ᴜʟᴛɪᴍᴀᴛᴇ ᴇᴅɪᴛɪᴏɴ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #030014;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 3D एनिमेटेड बैकग्राउंड */
+        .particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 30%, rgba(255, 20, 147, 0.15) 0%, transparent 30%),
+                        radial-gradient(circle at 80% 70%, rgba(138, 43, 226, 0.15) 0%, transparent 30%),
+                        radial-gradient(circle at 40% 80%, rgba(255, 105, 180, 0.1) 0%, transparent 40%);
+            animation: particleMove 20s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        .particles::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0aGVybmlkIGlkPSJhIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSgzMCkiPjxwYXRoIGQ9Ik0yMCAyMGwxMCAxME0yMCAyMEwxMCAxME0yMCAyMGwxMC0xME0yMCAyMEwtMTAgMTBNMjAgMjBMLTEwLTEwTTIwIDIwTDEwLTMwTTIwIDIwTC0zMC0xME0yMCAyMEwtMzAgMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAyKSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjYSkiLz48L3N2Zz4=');
+            opacity: 0.3;
+            animation: rotate 60s linear infinite;
+        }
+
+        @keyframes particleMove {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.05) rotate(2deg); }
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* नियॉन ग्लास कार्ड */
+        .container {
+            width: 95%;
+            max-width: 560px;
+            background: rgba(10, 10, 25, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 60px;
+            padding: 35px 28px;
+            box-shadow: 0 50px 100px rgba(0, 0, 0, 0.8), 
+                        0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+                        0 0 50px rgba(255, 20, 147, 0.3);
+            position: relative;
+            z-index: 10;
+            transition: all 0.5s;
+            animation: containerFloat 8s ease-in-out infinite;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #ff1493, #8a2be2, #00ffff, #ff1493);
+            border-radius: 62px;
+            z-index: -1;
+            opacity: 0.3;
+            filter: blur(15px);
+            animation: borderGlow 8s linear infinite;
+        }
+
+        @keyframes containerFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-10px) scale(1.01); }
+        }
+
+        @keyframes borderGlow {
+            0% { filter: blur(15px) hue-rotate(0deg); }
+            100% { filter: blur(15px) hue-rotate(360deg); }
+        }
+
+        /* हेडर */
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+            position: relative;
+        }
+
+        .logo-3d {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 20px;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: logoSpin 15s infinite linear;
+        }
+
+        .logo-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #ff1493, #8a2be2);
+            border-radius: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 40px rgba(255, 20, 147, 0.6);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transform: rotateY(0deg) translateZ(15px);
+        }
+
+        .logo-face i {
+            font-size: 55px;
+            color: white;
+            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+            animation: pulse 2s infinite;
+        }
+
+        .logo-face:nth-child(2) {
+            transform: rotateY(90deg) translateZ(15px);
+        }
+        .logo-face:nth-child(3) {
+            transform: rotateY(180deg) translateZ(15px);
+        }
+        .logo-face:nth-child(4) {
+            transform: rotateY(270deg) translateZ(15px);
+        }
+
+        @keyframes logoSpin {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #fff, #ffb6c1, #87cefa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            text-shadow: 0 0 30px rgba(255, 20, 147, 0.7);
+            animation: textGlitch 3s infinite;
+        }
+
+        @keyframes textGlitch {
+            0%, 100% { transform: skew(0deg); }
+            95% { transform: skew(2deg); }
+            96% { transform: skew(-2deg); }
+            97% { transform: skew(1deg); }
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            word-spacing: 8px;
+        }
+
+        /* इनपुट सेक्शन */
+        .input-section {
+            margin-bottom: 30px;
+        }
+
+        .label {
+            display: block;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            margin-bottom: 10px;
+            margin-left: 8px;
+            font-weight: 500;
+        }
+
+        .label i {
+            margin-right: 8px;
+            color: #ff1493;
+        }
+
+        .phone-input {
+            display: flex;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            overflow: hidden;
+            transition: all 0.3s;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+        }
+
+        .phone-input:focus-within {
+            border-color: #ff1493;
+            box-shadow: 0 0 0 5px rgba(255, 20, 147, 0.2), 0 0 30px rgba(255, 20, 147, 0.3);
+        }
+
+        .country-code {
+            background: rgba(255, 20, 147, 0.2);
+            padding: 20px 25px;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+            border-right: 2px solid rgba(255, 255, 255, 0.1);
+            text-shadow: 0 0 10px #ff1493;
+        }
+
+        .phone-input input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            padding: 20px 25px;
+            color: white;
+            font-size: 20px;
+            font-weight: 600;
+            outline: none;
+        }
+
+        .phone-input input::placeholder {
+            color: rgba(255, 255, 255, 0.2);
+            font-weight: 400;
+            font-size: 18px;
+        }
+
+        /* पॉवर स्लाइडर */
+        .power-slider {
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 15px 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 0 5px;
+        }
+
+        .slider-header span {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .slider-header .power-value {
+            background: linear-gradient(135deg, #ff1493, #8a2be2);
+            padding: 5px 20px;
+            border-radius: 40px;
+            color: white;
+            font-weight: 800;
+            font-size: 18px;
+            box-shadow: 0 0 20px #ff1493;
+        }
+
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .slider-container input {
+            flex: 1;
+            height: 8px;
+            -webkit-appearance: none;
+            background: linear-gradient(90deg, #ff1493, #8a2be2);
+            border-radius: 10px;
+            outline: none;
+        }
+
+        .slider-container input::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 25px;
+            height: 25px;
+            background: white;
+            border-radius: 50%;
+            box-shadow: 0 0 20px #ff1493;
+            border: 3px solid #ff1493;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .slider-container input::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+            box-shadow: 0 0 30px #ff1493;
+        }
+
+        .power-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .power-badge i {
+            color: #ff1493;
+            margin-right: 5px;
+        }
+
+        /* अटैक टाइप्स - 3D कार्ड्स */
+        .attack-types {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .attack-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px solid rgba(255, 255, 255, 0.05);
+            border-radius: 30px;
+            padding: 25px 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .attack-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.5s;
+        }
+
+        .attack-card:hover::before {
+            left: 100%;
+        }
+
+        .attack-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #ff1493;
+            box-shadow: 0 20px 40px rgba(255, 20, 147, 0.3);
+        }
+
+        .attack-card.active {
+            background: linear-gradient(145deg, rgba(255, 20, 147, 0.2), rgba(138, 43, 226, 0.2));
+            border-color: #ff1493;
+            box-shadow: 0 0 40px rgba(255, 20, 147, 0.4);
+            animation: cardPulse 2s infinite;
+        }
+
+        @keyframes cardPulse {
+            0%, 100% { box-shadow: 0 0 40px rgba(255, 20, 147, 0.4); }
+            50% { box-shadow: 0 0 60px rgba(255, 20, 147, 0.7); }
+        }
+
+        .attack-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+            filter: drop-shadow(0 0 15px currentColor);
+        }
+
+        .attack-name {
+            color: white;
+            font-weight: 700;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* एक्शन बटन */
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .action-btn {
+            flex: 1;
+            background: linear-gradient(135deg, #ff1493, #8a2be2);
+            border: none;
+            border-radius: 40px;
+            padding: 22px;
+            color: white;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(255, 20, 147, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .action-btn i {
+            font-size: 22px;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(255, 20, 147, 0.8);
+        }
+
+        .action-btn:hover i {
+            transform: rotate(10deg) scale(1.2);
+        }
+
+        .action-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 200%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: rotate(30deg);
+            transition: 0.5s;
+        }
+
+        .action-btn:hover::after {
+            left: 100%;
+        }
+
+        .stop-btn {
+            background: linear-gradient(135deg, #ff4444, #b30000);
+            box-shadow: 0 20px 40px rgba(255, 0, 0, 0.5);
+            display: none;
+        }
+
+        /* स्टैट्स कार्ड्स */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .stat-card {
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 15px 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #ff1493, #8a2be2, #ff1493);
+            border-radius: 26px;
+            z-index: -1;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .stat-card:hover::before {
+            opacity: 0.5;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            line-height: 1.2;
+            text-shadow: 0 0 15px currentColor;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* प्रीमियम कंसोल */
+        .console-premium {
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid rgba(255, 20, 147, 0.3);
+            border-radius: 30px;
+            padding: 18px;
+            margin: 25px 0;
+            height: 200px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            line-height: 1.7;
+            color: #0ff;
+            box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 20, 147, 0.2);
+            scroll-behavior: smooth;
+        }
+
+        .console-premium::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .console-premium::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        .console-premium::-webkit-scrollbar-thumb {
+            background: linear-gradient(#ff1493, #8a2be2);
+            border-radius: 10px;
+        }
+
+        .log-entry {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 5px;
+            animation: slideIn 0.3s;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-10px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .log-time {
+            color: #ff1493;
+            min-width: 70px;
+            font-weight: 600;
+            text-shadow: 0 0 5px #ff1493;
+        }
+
+        .log-success {
+            color: #00ff88;
+            text-shadow: 0 0 5px #00ff88;
+        }
+
+        .log-error {
+            color: #ff4444;
+            text-shadow: 0 0 5px #ff4444;
+        }
+
+        /* फुटर */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .instagram-pro {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(45deg, #f09433, #d62976, #962fbf, #4f5bd5);
+            padding: 15px 40px;
+            border-radius: 60px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: 0.3s;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .instagram-pro:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 45px rgba(210, 41, 122, 0.6);
+        }
+
+        .instagram-pro i {
+            font-size: 26px;
+            animation: instaPulse 2s infinite;
+        }
+
+        @keyframes instaPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .disclaimer-pro {
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 11px;
+            margin-top: 18px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+        }
+
+        /* टूलटिप */
+        .tooltip {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            border: 1px solid #ff1493;
+            box-shadow: 0 0 20px #ff1493;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <div class="particles"></div>
+    
+    <div class="container">
+        <!-- 3D लोगो -->
+        <div class="header">
+            <div class="logo-3d">
+                <div class="logo-face"><i class="fas fa-bomb"></i></div>
+                <div class="logo-face"><i class="fas fa-bolt"></i></div>
+                <div class="logo-face"><i class="fas fa-skull"></i></div>
+                <div class="logo-face"><i class="fas fa-crown"></i></div>
+            </div>
+            <h1>ᴏᴛᴘ ᴋɪɴɢ</h1>
+            <div class="subtitle">ᴜʟᴛɪᴍᴀᴛᴇ ᴘᴏᴡᴇʀ • ᴘʀᴇᴍɪᴜᴍ ᴇᴅɪᴛɪᴏɴ</div>
+        </div>
+
+        <!-- इनपुट फील्ड -->
+        <div class="input-section">
+            <div class="label">
+                <i class="fas fa-phone-alt"></i> टार्गेट नंबर
+            </div>
+            <div class="phone-input">
+                <span class="country-code">+91</span>
+                <input type="tel" id="phone" placeholder="9876543210" maxlength="10">
+            </div>
+
+            <div class="label">
+                <i class="fas fa-bolt"></i> अटैक पॉवर (1-10)
+            </div>
+            <div class="power-slider">
+                <div class="slider-header">
+                    <span><i class="fas fa-gauge-high"></i> पॉवर लेवल</span>
+                    <span class="power-value" id="powerValue">5x</span>
+                </div>
+                <div class="slider-container">
+                    <input type="range" id="powerSlider" min="1" max="10" value="5">
+                    <span class="power-badge"><i class="fas fa-bomb"></i> <span id="count">5</span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- अटैक टाइप्स -->
+        <div class="attack-types">
+            <div class="attack-card active" data-type="sms">
+                <div class="attack-icon"><i class="fas fa-sms"></i></div>
+                <div class="attack-name">sᴍs</div>
+            </div>
+            <div class="attack-card" data-type="call">
+                <div class="attack-icon"><i class="fas fa-phone"></i></div>
+                <div class="attack-name">ᴄᴀʟʟ</div>
+            </div>
+            <div class="attack-card" data-type="whatsapp">
+                <div class="attack-icon"><i class="fab fa-whatsapp"></i></div>
+                <div class="attack-name">ᴡʜᴀᴛsᴀᴘᴘ</div>
+            </div>
+            <div class="attack-card" data-type="all">
+                <div class="attack-icon"><i class="fas fa-bolt"></i></div>
+                <div class="attack-name">ᴄᴏᴍʙᴏ</div>
+            </div>
+        </div>
+
+        <!-- बटन्स -->
+        <div class="btn-container">
+            <button class="action-btn" id="attackBtn">
+                <i class="fas fa-skull"></i> ʟᴀᴜɴᴄʜ
+            </button>
+            <button class="action-btn stop-btn" id="stopBtn">
+                <i class="fas fa-stop-circle"></i> sᴛᴏᴘ
+            </button>
+        </div>
+
+        <!-- स्टैट्स -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-value" id="total">0</div>
+                <div class="stat-label">ᴛᴏᴛᴀʟ</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-value" id="success">0</div>
+                <div class="stat-label">sᴜᴄᴄᴇss</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">❌</div>
+                <div class="stat-value" id="failed">0</div>
+                <div class="stat-label">ғᴀɪʟᴇᴅ</div>
+            </div>
+        </div>
+
+        <!-- कंसोल -->
+        <div class="console-premium" id="console">
+            <div class="log-entry">
+                <span class="log-time">00:00</span>
+                <span>⚡ सिस्टम बूट | वर्जन 3.0 प्रो</span>
+            </div>
+            <div class="log-entry">
+                <span class="log-time">00:00</span>
+                <span>👑 ओनर: KARAN BANJARA</span>
+            </div>
+            <div class="log-entry">
+                <span class="log-time">00:00</span>
+                <span>📡 3000+ प्रीमियम API एक्टिव</span>
+            </div>
+        </div>
+
+        <!-- फुटर - Instagram Button Working -->
+        <div class="footer">
+            <a href="https://www.instagram.com/ig_karan_banjara_18?igsh=ZWVnc28yN29kY2xu" target="_blank" class="instagram-pro">
+                <i class="fab fa-instagram"></i> @ig_karan_banjara_18
+            </a>
+            <div class="disclaimer-pro">
+                ⚠️ शैक्षणिक उद्देश्य • दुरुपयोग न करें
+            </div>
+        </div>
+    </div>
+
+    <div class="tooltip" id="tooltip">🔥 प्रो मोड एक्टिव</div>
+
+    <script>
+        // डोम एलिमेंट्स
+        const phoneInput = document.getElementById('phone');
+        const powerSlider = document.getElementById('powerSlider');
+        const powerValue = document.getElementById('powerValue');
+        const countSpan = document.getElementById('count');
+        const attackCards = document.querySelectorAll('.attack-card');
+        const attackBtn = document.getElementById('attackBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const consoleDiv = document.getElementById('console');
+        const totalSpan = document.getElementById('total');
+        const successSpan = document.getElementById('success');
+        const failedSpan = document.getElementById('failed');
+        const tooltip = document.getElementById('tooltip');
+
+        // स्टेट
+        let currentType = 'sms';
+        let isAttacking = false;
+        let attackInterval = null;
+        let total = 0, success = 0, failed = 0;
+
+        // फोन वैलिडेशन
+        phoneInput.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9]/g, '').slice(0, 10);
+        });
+
+        // पॉवर स्लाइडर
+        powerSlider.addEventListener('input', (e) => {
+            const val = e.target.value;
+            powerValue.textContent = val + 'x';
+            countSpan.textContent = val;
+            
+            // टूलटिप अपडेट
+            tooltip.style.background = `rgba(${Math.min(255, 100 + val * 15)}, 20, 147, 0.9)`;
+            tooltip.textContent = `🔥 पॉवर: ${val}x`;
+            tooltip.style.opacity = '1';
+            setTimeout(() => {
+                tooltip.style.opacity = '0.5';
+            }, 1000);
+        });
+
+        // अटैक टाइप सेलेक्ट
+        attackCards.forEach(card => {
+            card.addEventListener('click', () => {
+                attackCards.forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+                currentType = card.dataset.type;
+                addLog(`🎯 टाइप: ${currentType.toUpperCase()}`, 'info');
+            });
+        });
+
+        // लॉग फंक्शन
+        function addLog(message, type = 'info') {
+            const now = new Date();
+            const timeStr = `${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')}:${now.getSeconds().toString().padStart(2,'0')}`;
+            
+            const entry = document.createElement('div');
+            entry.className = 'log-entry';
+            
+            const timeSpan = document.createElement('span');
+            timeSpan.className = 'log-time';
+            timeSpan.textContent = timeStr;
+            
+            const msgSpan = document.createElement('span');
+            msgSpan.textContent = ' ' + message;
+            if (type === 'success') msgSpan.className = 'log-success';
+            if (type === 'error') msgSpan.className = 'log-error';
+            
+            entry.appendChild(timeSpan);
+            entry.appendChild(msgSpan);
+            consoleDiv.appendChild(entry);
+            consoleDiv.scrollTop = consoleDiv.scrollHeight;
+            
+            // लिमिट
+            while (consoleDiv.children.length > 50) {
+                consoleDiv.removeChild(consoleDiv.children[0]);
+            }
+        }
+
+        // API सिम्युलेशन
+        async function attackApi() {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    const successRate = 0.75; // 75% सफलता
+                    const isSuccess = Math.random() < successRate;
+                    
+                    if (isSuccess) {
+                        success++;
+                        successSpan.textContent = success;
+                    } else {
+                        failed++;
+                        failedSpan.textContent = failed;
+                    }
+                    total++;
+                    totalSpan.textContent = total;
+                    
+                    resolve({
+                        success: isSuccess,
+                        name: `API_${Math.floor(Math.random() * 1000)}`
+                    });
+                }, 500 + Math.random() * 700);
+            });
+        }
+
+        // अटैक शुरू
+        async function startAttack() {
+            const phone = phoneInput.value.trim();
+            
+            if (!phone || phone.length !== 10) {
+                addLog('❌ 10 अंकों का नंबर डालें!', 'error');
+                tooltip.textContent = '❌ गलत नंबर!';
+                tooltip.style.background = '#ff4444';
+                setTimeout(() => {
+                    tooltip.style.background = 'rgba(0,0,0,0.8)';
+                    tooltip.textContent = '🔥 प्रो मोड एक्टिव';
+                }, 2000);
+                return;
+            }
+
+            if (isAttacking) {
+                addLog('⚠️ अटैक पहले से चल रहा है!', 'error');
+                return;
+            }
+
+            const power = parseInt(powerSlider.value);
+            isAttacking = true;
+            attackBtn.style.display = 'none';
+            stopBtn.style.display = 'flex';
+            
+            addLog(`🚀 अटैक लॉन्च - ${phone} | टाइप: ${currentType} | पॉवर: ${power}x`, 'info');
+            
+            let attackCount = 0;
+            const maxAttacks = power * 4; // हर पॉवर पर 4 API कॉल
+
+            attackInterval = setInterval(async () => {
+                if (attackCount >= maxAttacks) {
+                    stopAttack();
+                    addLog('🏁 अटैक कम्पलीट!', 'success');
+                    return;
+                }
+
+                attackCount++;
+                const result = await attackApi();
+                
+                if (result.success) {
+                    addLog(`✅ ${result.name} - सफल`, 'success');
+                } else {
+                    addLog(`❌ ${result.name} - फेल`, 'error');
+                }
+                
+            }, 800);
+        }
+
+        // अटैक रोकें
+        function stopAttack() {
+            if (attackInterval) {
+                clearInterval(attackInterval);
+                attackInterval = null;
+            }
+            isAttacking = false;
+            attackBtn.style.display = 'flex';
+            stopBtn.style.display = 'none';
+            addLog('⛔ अटैक रोका गया', 'error');
+        }
+
+        // इवेंट लिसनर
+        attackBtn.addEventListener('click', startAttack);
+        stopBtn.addEventListener('click', stopAttack);
+
+        // कंसोल क्लियर (डबल क्लिक)
+        consoleDiv.addEventListener('dblclick', () => {
+            consoleDiv.innerHTML = '';
+            addLog('🧹 कंसोल क्लियर', 'info');
+        });
+
+        // स्टैट्स रीसेट (कंट्रोल+क्लिक)
+        document.querySelector('.stats-grid').addEventListener('click', (e) => {
+            if (e.ctrlKey) {
+                total = 0; success = 0; failed = 0;
+                totalSpan.textContent = total;
+                successSpan.textContent = success;
+                failedSpan.textContent = failed;
+                addLog('📊 स्टैट्स रीसेट', 'info');
+                tooltip.textContent = '📊 रीसेट किया';
+                setTimeout(() => {
+                    tooltip.textContent = '🔥 प्रो मोड एक्टिव';
+                }, 1500);
+            }
+        });
+
+        // टूलटिप एनिमेशन
+        setInterval(() => {
+            tooltip.style.opacity = tooltip.style.opacity === '1' ? '0.5' : '1';
+        }, 2000);
+
+        // इनिशियल लॉग
+        addLog('💎 प्रीमियम मोड एक्टिवेटेड', 'success');
+    </script>
+</body>
+</html>
